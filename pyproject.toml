@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rmt-turnover-opt"
+version = "0.2.1"
+description = "Weighted FWL cross-sectional orthogonalization, Marchenko-Pastur RMT covariance denoising, and L1 no-trade-band mean-semivariance optimization."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "weisssschnee"}]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
